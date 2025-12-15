@@ -1,0 +1,10 @@
+version: "2"
+sql:
+  - schema: "../migrations/000001_init_schema.up.sql"
+    queries: "query.sql"
+    engine: "postgresql"
+    gen:
+      go:
+        package: "repository"
+        out: "../../internal/repository"
+        sql_package: "pgx/v5"
